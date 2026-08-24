@@ -1,0 +1,64 @@
+name: namma_stock
+description: Namma Stock inventory architecture foundation.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+  flutter: '>=3.32.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.0.0
+  firebase_auth: ^6.0.0
+  cloud_firestore: ^6.0.0
+  firebase_storage: ^13.0.0
+  firebase_messaging: ^16.0.0
+  firebase_analytics: ^12.0.0
+  firebase_app_check: ^0.4.6
+  firebase_ai: ^3.15.0
+  flutter_riverpod: ^3.0.0
+  go_router: ^16.0.0
+  flutter_screenutil: ^5.9.3
+  google_sign_in: ^6.2.1
+  flutter_svg: ^2.2.0
+  google_fonts: ^6.3.0
+  image_picker: ^1.2.1
+  camera: ^0.11.2
+  document_scanner_flutter: ^0.4.0
+  google_mlkit_text_recognition: ^0.15.0
+  speech_to_text: ^7.4.0
+  flutter_tts: ^4.2.3
+  permission_handler: ^12.0.1
+  shared_preferences: ^2.5.3
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  equatable: ^2.0.7
+  path_provider: ^2.0.0
+  share_plus: ^11.0.0
+  image: ^4.0.17
+  cunning_document_scanner: ^2.8.0
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "lib/images/nsfinal.jpeg"
+  adaptive_icon_background: "#F7F2E8"
+  adaptive_icon_foreground: "lib/images/nsfinal.jpeg"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - lib/images/
+    - lib/icons/
+    - lib/animations/
+  fonts: []
